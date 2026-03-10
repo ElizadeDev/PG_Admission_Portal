@@ -1,0 +1,3 @@
+<?php  $pro->check_login();  //check if user is logged-in...then check if the user is an admin...
+    if($pro->adminLevel()==FALSE){ session_destroy(); header("location: login.php"); } 
+?>

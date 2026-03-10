@@ -1,0 +1,208 @@
+
+    {
+        "rrr": "270920420238",
+        "channel": "INTERNETBANKING",
+        "billerName": "ELIZADE UNIVERSITY ILARA-MOKIN",
+        "payerName": "Awoyinka Oluwagbemileke Omolara",
+        "amount": 927500.00,
+        "transactiondate": "2023-10-23 00:00:00",
+        "debitdate": "2023-10-23 14:26:34",
+        "bank": "035",
+        "branch": "",
+        "serviceTypeId": "9908522211",
+        "orderRef": "EUPG-1628474224",
+        "orderId": "EUPG-1628474224",
+        "payerPhoneNumber": "09031433171",
+        "payerEmail": "fola@gmail.com",
+        "type": "PY",
+        "customFieldData": [],
+        "parentRRRDetails": {
+            "ValueKind": 1
+        },
+        "chargeFee": 322.50,
+        "paymentDescription": "payment for school fees",
+        "integratorsEmail": "",
+        "integratorsPhonenumber": ""
+    }
+
+    {
+        "rrr": "270920420238",
+        "channel": "INTERNETBANKING",
+        "billerName": "ELIZADE UNIVERSITY ILARA-MOKIN",
+        "payerName": "Awoyinka Oluwagbemileke Omolara",
+        "amount": 927500.00,
+        "transactiondate": "2023-10-23 00:00:00",
+        "debitdate": "2023-10-23 14:26:34",
+        "bank": "035",
+        "branch": "",
+        "serviceTypeId": "9908522211",
+        "orderRef": "EUPG-1628474224",
+        "orderId": "EUPG-1628474224",
+        "payerPhoneNumber": "09031433171",
+        "payerEmail": "fola@gmail.com",
+        "type": "PY",
+        "customFieldData": [],
+        "parentRRRDetails": {
+            "ValueKind": 1
+        },
+        "chargeFee": 322.50,
+        "paymentDescription": "payment for school fees",
+        "integratorsEmail": "",
+        "integratorsPhonenumber": ""
+    }
+
+    {
+        "rrr": "270920420238",
+        "channel": "INTERNETBANKING",
+        "billerName": "ELIZADE UNIVERSITY ILARA-MOKIN",
+        "payerName": "Awoyinka Oluwagbemileke Omolara",
+        "amount": 927500.00,
+        "transactiondate": "2023-10-23 00:00:00",
+        "debitdate": "2023-10-23 14:26:34",
+        "bank": "035",
+        "branch": "",
+        "serviceTypeId": "9908522211",
+        "orderRef": "EUPG-1628474224",
+        "orderId": "EUPG-1628474224",
+        "payerPhoneNumber": "09031433171",
+        "payerEmail": "fola@gmail.com",
+        "type": "PY",
+        "customFieldData": [],
+        "parentRRRDetails": {
+            "ValueKind": 1
+        },
+        "chargeFee": 322.50,
+        "paymentDescription": "payment for school fees",
+        "integratorsEmail": "",
+        "integratorsPhonenumber": ""
+    }
+
+    {
+        "rrr": "270920420238",
+        "channel": "INTERNETBANKING",
+        "billerName": "ELIZADE UNIVERSITY ILARA-MOKIN",
+        "payerName": "Awoyinka Oluwagbemileke Omolara",
+        "amount": 927500.00,
+        "transactiondate": "2023-10-23 00:00:00",
+        "debitdate": "2023-10-23 14:26:34",
+        "bank": "035",
+        "branch": "",
+        "serviceTypeId": "9908522211",
+        "orderRef": "EUPG-1628474224",
+        "orderId": "EUPG-1628474224",
+        "payerPhoneNumber": "09031433171",
+        "payerEmail": "fola@gmail.com",
+        "type": "PY",
+        "customFieldData": [],
+        "parentRRRDetails": {
+            "ValueKind": 1
+        },
+        "chargeFee": 322.50,
+        "paymentDescription": "payment for school fees",
+        "integratorsEmail": "",
+        "integratorsPhonenumber": ""
+    }
+
+    {
+        "rrr": "270920420238",
+        "channel": "INTERNETBANKING",
+        "billerName": "ELIZADE UNIVERSITY ILARA-MOKIN",
+        "payerName": "Awoyinka Oluwagbemileke Omolara",
+        "amount": 927500.00,
+        "transactiondate": "2023-10-23 00:00:00",
+        "debitdate": "2023-10-23 14:26:34",
+        "bank": "035",
+        "branch": "",
+        "serviceTypeId": "9908522211",
+        "orderRef": "EUPG-1628474224",
+        "orderId": "EUPG-1628474224",
+        "payerPhoneNumber": "09031433171",
+        "payerEmail": "fola@gmail.com",
+        "type": "PY",
+        "customFieldData": [],
+        "parentRRRDetails": {
+            "ValueKind": 1
+        },
+        "chargeFee": 322.50,
+        "paymentDescription": "payment for school fees",
+        "integratorsEmail": "",
+        "integratorsPhonenumber": ""
+    }
+
+    {
+        "rrr": "270920420238",
+        "channel": "INTERNETBANKING",
+        "billerName": "ELIZADE UNIVERSITY ILARA-MOKIN",
+        "payerName": "Awoyinka Oluwagbemileke Omolara",
+        "amount": 927500.00,
+        "transactiondate": "2023-10-23 00:00:00",
+        "debitdate": "2023-10-23 14:26:34",
+        "bank": "035",
+        "branch": "",
+        "serviceTypeId": "9908522211",
+        "orderRef": "EUPG-1628474224",
+        "orderId": "EUPG-1628474224",
+        "payerPhoneNumber": "09031433171",
+        "payerEmail": "fola@gmail.com",
+        "type": "PY",
+        "customFieldData": [],
+        "parentRRRDetails": {
+            "ValueKind": 1
+        },
+        "chargeFee": 322.50,
+        "paymentDescription": "payment for school fees",
+        "integratorsEmail": "",
+        "integratorsPhonenumber": ""
+    }
+
+    {
+        "rrr": "270920420238",
+        "channel": "INTERNETBANKING",
+        "billerName": "ELIZADE UNIVERSITY ILARA-MOKIN",
+        "payerName": "Awoyinka Oluwagbemileke Omolara",
+        "amount": 927500.00,
+        "transactiondate": "2023-10-23 00:00:00",
+        "debitdate": "2023-10-23 14:26:34",
+        "bank": "035",
+        "branch": "",
+        "serviceTypeId": "9908522211",
+        "orderRef": "EUPG-1628474224",
+        "orderId": "EUPG-1628474224",
+        "payerPhoneNumber": "09031433171",
+        "payerEmail": "fola@gmail.com",
+        "type": "PY",
+        "customFieldData": [],
+        "parentRRRDetails": {
+            "ValueKind": 1
+        },
+        "chargeFee": 322.50,
+        "paymentDescription": "payment for school fees",
+        "integratorsEmail": "",
+        "integratorsPhonenumber": ""
+    }
+
+    {
+        "rrr": "270920420238",
+        "channel": "INTERNETBANKING",
+        "billerName": "ELIZADE UNIVERSITY ILARA-MOKIN",
+        "payerName": "Awoyinka Oluwagbemileke Omolara",
+        "amount": 10000.00,
+        "transactiondate": "2023-10-23 00:00:00",
+        "debitdate": "2023-10-23 14:26:34",
+        "bank": "035",
+        "branch": "",
+        "serviceTypeId": "9908522211",
+        "orderRef": "EUPG-7132425786",
+        "orderId": "EUPG-7132425786",
+        "payerPhoneNumber": "09031433171",
+        "payerEmail": "fola2@gmail.com",
+        "type": "PY",
+        "customFieldData": [],
+        "parentRRRDetails": {
+            "ValueKind": 1
+        },
+        "chargeFee": 322.50,
+        "paymentDescription": "Application Fee",
+        "integratorsEmail": "",
+        "integratorsPhonenumber": ""
+    }
